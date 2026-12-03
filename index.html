@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nebula Store — Akun Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body class="marketplace">
+  <div class="mesh"></div>
+  <header class="nav-wrap"><nav class="navbar glass"><a class="brand" href="index.html"><b class="brand-mark">N</b>NEBULA<span>STORE</span></a><button class="menu-toggle" aria-label="Buka menu">☰</button><div class="nav-links"><a class="active" href="index.html">Katalog</a><a href="#cara-beli">Cara Beli</a><a href="support.html">Support Streamer</a></div><div class="nav-account"></div></nav></header>
+  <main class="market-main">
+    <section class="promo-carousel" aria-label="Promo game">
+      <div class="carousel-window">
+        <article class="promo-slide active" style="--banner:url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&q=85')"><div class="promo-copy"><span>VALORANT</span><h2>Account drop<br>minggu ini.</h2><p>Listing baru dengan rank dan skin yang tercantum jelas.</p><a href="#katalog">Lihat listing →</a></div></article>
+        <article class="promo-slide" style="--banner:url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=85')"><div class="promo-copy"><span>MOBILE LEGENDS</span><h2>Rank tinggi.<br>Detail lengkap.</h2><p>Filter akun ML yang masih tersedia dari katalog.</p><a href="#katalog">Buka katalog →</a></div></article>
+        <article class="promo-slide" style="--banner:url('https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=1600&q=85')"><div class="promo-copy"><span>READY STOCK</span><h2>Masuk, cek,<br>hubungi admin.</h2><p>Status ready dan sold diperbarui dari panel stok.</p><a href="#katalog">Cek sekarang →</a></div></article>
+      </div>
+      <div class="carousel-controls"><button data-carousel="prev" aria-label="Banner sebelumnya">←</button><div class="carousel-dots" aria-label="Pilih banner"><button class="active" data-slide="0"></button><button data-slide="1"></button><button data-slide="2"></button></div><button data-carousel="next" aria-label="Banner berikutnya">→</button></div>
+    </section>
+    <section class="market-intro">
+      <div><p class="market-kicker">KATALOG / DIPERBARUI DARI STOK</p><h1>Akun game yang sedang tersedia.</h1><p>Gunakan filter untuk melihat game dan status. Tekan WhatsApp pada akun yang ingin kamu tanyakan.</p></div>
+      <aside class="market-note"><b>Info stok</b><span>Label <strong>sold</strong> tetap ditampilkan sebagai riwayat penjualan.</span></aside>
+    </section>
+    <section class="catalog-shell glass" id="katalog">
+      <div class="catalog-top"><div><p class="eyebrow">KATALOG AKUN</p><h2>Semua listing</h2></div><span class="catalog-live">Stok tersinkron</span></div>
+      <div class="filter-area"><div><p class="filter-label">Game</p><div class="filters"><button class="filter active" data-game="all">Semua</button><button class="filter" data-game="roblox">Roblox</button><button class="filter" data-game="ml">Mobile Legends</button><button class="filter" data-game="valorant">Valorant</button><button class="filter" data-game="ff">Free Fire</button></div></div><div><p class="filter-label">Ketersediaan</p><div class="filters"><button class="filter active" data-stock="all">Semua</button><button class="filter" data-stock="available">Tersedia</button><button class="filter" data-stock="sold">Terjual</button></div></div></div>
+      <div class="account-grid" id="accountGrid"></div>
+    </section>
+    <section class="purchase-notes" id="cara-beli"><div><span>01</span><h3>Temukan listing</h3><p>Cek game, detail akun, harga, dan statusnya.</p></div><div><span>02</span><h3>Kirim pesan</h3><p>Tombol WhatsApp memasukkan nama akun serta harga.</p></div><div><span>03</span><h3>Konfirmasi ke admin</h3><p>Admin mengecek stok sebelum kamu melakukan pembayaran.</p></div></section>
+    <section class="reasons"><div class="reasons-heading"><p class="eyebrow">CARA KERJA TOKO</p><h2>Informasi yang kamu lihat sebelum chat admin.</h2></div><div class="reason-grid"><article><i>01</i><h3>Status jelas</h3><p>Listing dibedakan antara tersedia dan sudah terjual.</p></article><article><i>02</i><h3>Harga terlihat</h3><p>Harga ada pada kartu akun sebelum kamu membuka WhatsApp.</p></article><article><i>03</i><h3>Detail singkat</h3><p>Rank, skin, atau gamepass diringkas pada setiap listing.</p></article><article><i>04</i><h3>Chat langsung</h3><p>Pesan WhatsApp membawa nama akun dan harganya.</p></article></div></section>
+  </main>
+  <footer class="store-footer"><div class="footer-brand"><a class="brand" href="index.html"><b class="brand-mark">N</b>NEBULA<span>STORE</span></a><p>Marketplace akun game. Cek detail listing sebelum menghubungi admin.</p><div class="footer-status"><i></i> Dukungan via WhatsApp</div></div><div><b>Pembeli</b><a href="#katalog">Katalog akun</a><a href="#cara-beli">Cara beli</a><a href="support.html">Support streamer</a></div><div><b>Informasi</b><a href="#cara-beli">Status pesanan</a><a href="#cara-beli">Ketentuan transaksi</a><a href="#cara-beli">Pusat bantuan</a></div><div><b>Admin</b><a href="admin.html">Panel stok</a><a href="admin.html">Tambah listing</a></div><small>© 2026 Nebula Store. Semua harga dalam Rupiah.</small></footer>
+  <div class="modal" id="authModal"><div class="modal-panel glass"><button class="close-modal" aria-label="Tutup">×</button><p class="eyebrow">AKUN PEMBELI</p><h2 id="authTitle">Masuk</h2><form id="authForm"><label>Nama pengguna<input id="authName" placeholder="Nama tampilan"></label><label>Email<input id="authEmail" type="email" required placeholder="nama@email.com"></label><label>Kata sandi<input id="authPassword" type="password" required minlength="6"></label><button id="authSubmit" class="primary-btn">Login</button></form><p class="switch-auth">Belum punya akun? <button data-switch-auth>Daftar</button></p></div></div><div class="toast" id="toast"></div>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script><script src="script.js"></script>
+</body></html>
